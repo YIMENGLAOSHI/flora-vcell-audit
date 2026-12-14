@@ -1,5 +1,10 @@
 # VCIA - Virtual-Cell Integrity Audit (FLORA upgrade arm)
 
+
+> [!NOTE]
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-12 · 66 次提交 · **审计工具族**
+> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+
 Falsifiable, third-party audit of virtual-cell / perturbation-response models
 (CellGemma, Arc State, scGPT, Geneformer, TxPert, GEARS, Tahoe-x1, C2S-Scale)
 using the ecosystem's existing machinery: matched-random-null + base-rate-aware PPV
