@@ -41,4 +41,4 @@ numerically_reproduced requires re-running public checkpoints on GPU/Colab (see 
 
 ## VCIA v2 — Cell-Eval / VCC 集成判据（2026-12-12）
 - celleval_vcc_audit.py：三条主张结构判据（COMPOSITE 综合分分解 / BGSPEC 背景特异性 / CALIB DE 精确率），锚点=VCC 2025/2026 官方事实（data/celleval-vcc-anchors.json，含 Illumina 0.4399 免责、PDS/Jaccard 排名反转、跨背景同预测发现、参赛队数跨源不一致观察）
-- 与 cell_killtest.py（数值复算层）互补：一个审主张结构，一个审数字
+- 与 vcell_killtest.py（数值复算层）互补：一个审主张结构，一个审数字
