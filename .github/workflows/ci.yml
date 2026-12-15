@@ -26,3 +26,6 @@ jobs:
         run: python -m compileall -q .
       - name: selftest
         run: python vcell_killtest.py selftest
+      # VCIA v2 主张结构判据自测（读 data/celleval-vcc-anchors.json，零网络）。
+      - name: claim-structure selftest
+        run: python celleval_vcc_audit.py selftest
