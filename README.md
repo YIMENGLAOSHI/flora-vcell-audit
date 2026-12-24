@@ -2,8 +2,8 @@
 
 
 > [!NOTE]
-> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-12 · 66 次提交 · **审计工具族**
-> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-25 · 提交历史见 [commits](https://github.com/YIMENGLAOSHI/flora-vcell-audit/commits/main) · **审计工具族**
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
 
 Falsifiable, third-party audit of virtual-cell / perturbation-response models
 (CellGemma, Arc State, scGPT, Geneformer, TxPert, GEARS, Tahoe-x1, C2S-Scale)
@@ -28,15 +28,15 @@ numerically_reproduced requires re-running public checkpoints on GPU/Colab (see 
 
 | 项目 | 关系 |
 |---|---|
-| [garden-null-registry](https://github.com/yimeng2026/garden-null-registry) | NR-2026-vcia-g1-null 登记 |
-| [evidence-schema](https://github.com/yimeng2026/evidence-schema) | 预注册判据 docs/32-vcia-g1-killtest |
-| [garden-audit-live](https://github.com/yimeng2026/garden-audit-live) | 文献主张审计姊妹线 |
+| [garden-null-registry](https://github.com/YIMENGLAOSHI/garden-null-registry) | NR-2026-vcia-g1-null 登记 |
+| [evidence-schema](https://github.com/YIMENGLAOSHI/evidence-schema) | 预注册判据 docs/32-vcia-g1-killtest |
+| [garden-audit-live](https://github.com/YIMENGLAOSHI/garden-audit-live) | 文献主张审计姊妹线 |
 
-**完整目录**：[garden-index](https://github.com/yimeng2026/garden-index)
+**完整目录**：[garden-index](https://github.com/YIMENGLAOSHI/garden-index)
 
 ---
 
-**跨线连接层**：[映射表](https://github.com/yimeng2026/garden-crosswalk) · [领域模板](https://github.com/yimeng2026/garden-templates) · [端到端演示](https://github.com/yimeng2026/garden-demo) · [总索引](https://github.com/yimeng2026/garden-index)
+**跨线连接层**：[映射表](https://github.com/YIMENGLAOSHI/garden-crosswalk) · [领域模板](https://github.com/YIMENGLAOSHI/garden-templates) · [端到端演示](https://github.com/YIMENGLAOSHI/garden-demo) · [总索引](https://github.com/YIMENGLAOSHI/garden-index)
 
 
 ## VCIA v2 — Cell-Eval / VCC 集成判据（2026-12-12）
