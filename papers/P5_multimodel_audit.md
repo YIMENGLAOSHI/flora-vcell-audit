@@ -1,3 +1,18 @@
+---
+title: "多模型横向可证伪审计：虚拟细胞扰动预测在"朴素基线"前的真实位置"
+author: "TOE-SYLVA"
+date: "2026-12-25"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "虚拟细胞"
+  - "逐设置匹配"
+  - "覆盖率混淆"
+  - "mean-shift 基线"
+  - "可证伪"
+  - "预注册"
+  - "pdfplumber 表格抽取"
+---
 # 多模型横向可证伪审计：虚拟细胞扰动预测在"朴素基线"前的真实位置
 
 **A Multi-Model Falsifiable Audit: Where Virtual-Cell Perturbation Models Actually Sit Relative to Naive Baselines**

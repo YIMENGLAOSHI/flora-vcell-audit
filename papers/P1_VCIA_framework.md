@@ -1,3 +1,19 @@
+---
+title: "VCIA：面向虚拟细胞扰动响应模型的可证伪第三方审计框架"
+author: "TOE-SYLVA"
+date: "2026-12-25"
+version: "v1.0"
+status: DRAFT
+keywords:
+  - "虚拟细胞"
+  - "扰动响应预测"
+  - "可证伪"
+  - "匹配随机零模型"
+  - "基率感知"
+  - "预注册"
+  - "证据分级"
+  - "开源合规"
+---
 # VCIA：面向虚拟细胞扰动响应模型的可证伪第三方审计框架
 
 **Virtual-Cell Integrity Audit (VCIA): A Falsifiable Third-Party Audit Framework for Perturbation-Response Foundation Models**
